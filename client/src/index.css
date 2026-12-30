@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@theme {
+  --color-tiffin-primary: #8E0D3C;
+  --color-tiffin-secondary: #1D1842;
+  --color-tiffin-orange: #EF3B33;
+  --color-tiffin-pink: #FDA1A2;
+
+  --color-tiffin-background: #FFF8F6;
+  --color-tiffin-surface: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #FFF8F6;
+  color: #1D1842;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+a {
+  transition: all 0.25s ease;
+}
+
+::selection {
+  background-color: #FDA1A2;
+  color: #1D1842;
+}
+
+.filter-input {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 14px;
+  color: #1D1842;
+  background-color: white;
+  outline: none;
+}
+
+.filter-input:focus {
+  border-color: #8E0D3C;
+  box-shadow: 0 0 0 2px rgba(142, 13, 60, 0.1);
+}
