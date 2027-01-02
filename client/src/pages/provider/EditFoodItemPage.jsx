@@ -50,9 +50,11 @@ const EditFoodItemPage = () => {
         ]);
 
         const items =
+          foodResponse.data?.foodItems ||
           foodResponse.data?.data?.foodItems ||
-          foodResponse.data?.data ||
-          [];
+          (Array.isArray(foodResponse.data?.data)
+            ? foodResponse.data.data
+            : []);
 
         const foodItem = items.find(
           (item) => item._id === foodItemId
@@ -163,7 +165,7 @@ const EditFoodItemPage = () => {
           .filter(Boolean),
       };
 
-      await api.patch(
+      await api.put(
         `/providers/food-items/${foodItemId}`,
         payload
       );

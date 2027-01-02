@@ -121,17 +121,19 @@ const ProviderFoodItemsPage = () => {
     try {
       setUpdatingId(foodItem._id);
 
-      const response = await api.patch(
+      const response = await api.put(
         `/providers/food-items/${foodItem._id}`,
         {
           isAvailable: !foodItem.isAvailable,
         }
       );
 
+      const updatedFoodItem = response.data.foodItem;
+
       setFoodItems((previous) =>
         previous.map((item) =>
           item._id === foodItem._id
-            ? response.data.data
+            ? updatedFoodItem
             : item
         )
       );

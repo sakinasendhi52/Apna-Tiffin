@@ -155,7 +155,7 @@ export const updateProviderSubscriptionPlan = async (req, res) => {
       },
       updates,
       {
-        new: true,
+        returnDocument: "after",
         runValidators: true,
       }
     ).populate("foodItems");

@@ -221,11 +221,19 @@ export const updateProviderFoodItem = async (req, res) => {
       }
     });
 
-    // Updated food items must be reviewed again by admin
-    foodItem.moderationStatus = "pending";
-    foodItem.moderationReason = "";
-    foodItem.reviewedBy = null;
-    foodItem.reviewedAt = null;
+    // Only send the item for re-approval when its food details change.
+    // Hiding or showing an approved item should not reset its approval.
+
+    const isAvailabilityOnlyUpdate = Object.keys(req.body).every(
+      (field) => field === "isAvailable"
+    );
+
+    if (!isAvailabilityOnlyUpdate) {
+      foodItem.moderationStatus = "pending";
+      foodItem.moderationReason = "";
+      foodItem.reviewedBy = null;
+      foodItem.reviewedAt = null;
+    }
 
     await foodItem.save();
 

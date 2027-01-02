@@ -546,7 +546,7 @@ export const cancelOrder = async (req, res) => {
         },
       },
       {
-        new: true,
+        returnDocument: "after",
         runValidators: true,
       }
     );
@@ -735,7 +735,7 @@ export const updateOrderDecision = async (req, res) => {
         },
       },
       {
-        new: true,
+        returnDocument: "after",
         runValidators: true,
       }
     );
@@ -923,7 +923,7 @@ export const updateProviderOrderStatus = async (req, res) => {
         },
       },
       {
-        new: true,
+        returnDocument: "after",
         runValidators: true,
       }
     );
