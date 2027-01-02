@@ -263,42 +263,6 @@ The following screenshots demonstrate the application's user interface and funct
 
 ---
 
-## 📂 Project Structure
-
-```text
-APNA-TIFFIN/
-│
-├── client/
-│   ├── public/
-│   │   └── screenshots/
-│   │       ├── admin/
-│   │       ├── customer/
-│   │       ├── provider/
-│   │       ├── login.jpeg
-│   │       └── register.jpeg
-│   │
-│   └── src/
-│       ├── components/
-│       ├── pages/
-│       ├── services/
-│       ├── context/
-│       ├── assets/
-│       └── ...
-│
-├── server/
-│   ├── config/
-│   ├── controllers/
-│   ├── models/
-│   ├── routes/
-│   ├── middleware/
-│   ├── services/
-│   └── ...
-│
-└── README.md
-```
-
----
-
 ## 🗄️ Database Models
 
 The application uses MongoDB to store and manage data.
@@ -374,7 +338,6 @@ npm run dev
 
 The frontend and backend should now be running locally.
 
-**Note:** The commands and environment variable names should match the scripts and configuration in your `client/package.json` and `server/package.json`.
 
 ---
 
@@ -412,8 +375,8 @@ Sample login credentials for demonstration:
 |---|---|---|
 | Customer | customer01@apnatiffin.com | Apna@12345 |
 | Provider | provider01@apnatiffin.com | Apna@12345 |
+| Admin |ApnaTiffin52@apnatiffin.com | ApnaTiffin@123 |
 
-Admin access depends on the admin account configured in the database.
 
 ---
 
