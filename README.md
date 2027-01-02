@@ -375,7 +375,7 @@ Sample login credentials for demonstration:
 |---|---|---|
 | Customer | customer01@apnatiffin.com | Apna@12345 |
 | Provider | provider01@apnatiffin.com | Apna@12345 |
-| Admin |ApnaTiffin52@apnatiffin.com | ApnaTiffin@123 |
+| Admin |ApnaTiffin52@gmail.com | ApnaTiffin@123 |
 
 
 ---
@@ -418,9 +418,6 @@ Sample login credentials for demonstration:
 
 **GitHub Repository:**  
 https://github.com/sakinasendhi52/Apna-Tiffin
-
-**Live Website:**  
-Not available yet.
 
 **Project Demonstration Video:**  
 [Apna Tiffin Demonstration](https://drive.google.com/file/d/1-TdV3AsJIFLF5IMcuVouiFeqMlQ-mcMA/view?usp=sharing)
