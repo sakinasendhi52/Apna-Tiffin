@@ -432,6 +432,12 @@ Not available yet.
 
 ## 👩‍💻 Author
 
-Developed as a full-stack web development project.
+<div align="center">
 
-**APNA-TIFFIN – Making Tiffin Services Simple and Accessible!** 🍱
+**Sakina Mufaddal Sendhi**
+
+[![GitHub](https://img.shields.io/badge/GitHub-sakinasendhi52-181717?style=for-the-badge&logo=github)](https://github.com/sakinasendhi52)
+
+⭐ Thank you for visiting this repository!
+
+</div>
